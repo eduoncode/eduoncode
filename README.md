@@ -1,97 +1,55 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="eduoncode visual banner with a minimalist API security gateway motif" src="./assets/header-light.svg" width="100%" />
+</picture>
 
-<!-- Header typing -->
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+there!+👋;I'm+Eduardo+Fernandes,+20+yo...;Nice+to+meet+you!&center=true&size=25">
-  </a>
-</h1>
+# Eduardo Fernandes
 
-<!-- Introdução -->
+**Software Developer** · Backend Engineering · API Security · Cloud Integrations
 
-## 💻 Brief introduction
+Rio de Janeiro, Brazil · [eduoncode.com](https://eduoncode.com) · [LinkedIn](https://www.linkedin.com/in/eduoncode) · [Repositories](https://github.com/eduoncode?tab=repositories)
 
-Hello, my name is [Eduardo Fernandes](https://www.linkedin.com/in/devdudu). I am a Computer Science student and I study Full Stack Development. To all visitors of my profile, whether you are recruiters, IT professionals, or fellow students, welcome! Suggestions, feedback, and collaborations are greatly appreciated. Feel free to browse through my [repositories](https://github.com/eduoncode?tab=repositories) and check out my projects. I'm glad to have you here!
+## About
 
-<!-- Status -->
+I build backend systems, enterprise integrations, and API architectures with a primary focus on TypeScript, Node.js, NestJS, and Microsoft Azure. Most of my work sits where service boundaries, identity, and application security meet.
 
-## ⚡ GitHub statistics
+Alongside enterprise systems, I work with Go and build open-source developer tooling aimed at simpler, safer workflows. I favor clear contracts, secure defaults, and software that stays maintainable over time.
 
-<p align="center">
+## Currently Building
 
-<a href="https://github.com/eduoncode?tab=repositories"><img src="https://github-readme-stats-tawny-sigma.vercel.app/api/?username=eduoncode&theme=github_dark&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"  width="48%" alt="@devDudu's github-readme-stats"/></a>
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=eduoncode&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="48%" alt="GitHub Streak" /></a>
+### Nexwarden
 
-</p>
+I am building **Nexwarden**, a Go-based API development platform currently in active development. Its intended direction is a local-first, Git-native workflow designed around cloud-native authentication, security, and privacy by design.
 
-<!-- activity graph heroku-app start -->
-<p align="center">
-    <a href="https://wakatime.com/@devDudu21">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=eduoncode&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Total%20contribution%20graph%20in%20all%20repo" width="95%" alt="activity graph">
-    </a>
-</p>
-<!-- activity graph heroku-app end -->
+## Selected Projects
 
-<p align="center">
-<a href="https://wakatime.com/@devDudu21"><img src="https://github-readme-stats.vercel.app/api/wakatime?username=devDudu21&theme=github_dark&hide_border=true&layout=compact&hide_title=true&langs_count=14&range=all_time"  width="58%" alt="@eduoncode's wakatime stats"/></a>
-<a href="https://github.com/eduoncode?tab=achievements"><img src="https://github-profile-trophy.vercel.app/?username=eduoncode&theme=discord&no-frame=true&column=3&row=2"  width="38%" alt="@eduoncode's trophy stats"/></a>
-</p>
+- **[Entra-ID-Authentication-Flows](https://github.com/eduoncode/Entra-ID-Authentication-Flows)** — Reference monorepo demonstrating Microsoft Entra ID OAuth 2.0 and OIDC patterns across a NestJS resource server, web BFF and SPA clients, a background worker, and a CLI.
+- **[go-ping](https://github.com/eduoncode/go-ping)** — Layered Go REST API for monitoring website and service availability, with OpenAPI documentation and containerized deployment.
+- **[mcp-encore-server](https://github.com/eduoncode/mcp-encore-server)** — Modular Model Context Protocol (MCP) server in TypeScript exposing tools, resources, and prompts over a structured service layer.
+- **[flash-truth-cli](https://github.com/eduoncode/flash-truth-cli)** — Linux CLI utility that verifies true USB flash drive capacity with `f3`, detects counterfeit drives, and generates verification reports.
 
-<p align="center">
-<a href="https://gist.github.com/eduoncode"><img src="https://profile-counter.glitch.me/{eduoncode}/count.svg" alt="eduoncode :: Visitor's Count" /></a>
-</p>
+## Core Technologies
 
-<!-- Tecnologias -->
+| Focus | Technologies |
+| --- | --- |
+| **Primary stack** | `TypeScript` · `Node.js` · `NestJS` |
+| **Languages & web** | `Go` · `React` · `Next.js` |
+| **Cloud & data** | `Microsoft Azure` · `PostgreSQL` · `Redis` |
+| **Messaging & runtime** | `RabbitMQ` · `Docker` · `Linux` |
 
-## 🏷️ Languages
+<details>
+<summary>Additional stack &amp; engineering practices</summary>
 
-<p align="start">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,go" />
-  </a>
-</p>
+- **Languages & Web:** JavaScript, Python, Java, C, Express.js, Backend for Frontend (BFF)
+- **Security & Identity:** OAuth 2.0, OpenID Connect, JWT validation, API hardening, least privilege
+- **Azure Ecosystem:** API Management, Microsoft Entra ID, Managed Identity, Key Vault, App Service, Functions, Azure DevOps, Application Insights
+- **Data & Messaging:** Microsoft SQL Server, MongoDB, Valkey, Apache Kafka, Elasticsearch
+- **Practices:** Git, CI/CD, automated testing, static analysis, dependency security
 
+</details>
 
-## ⚡ Front-End
+---
 
-<h3>I have experience</h3>
-<p align="start">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,vite,nextjs" />
-  </a>
-</p>
-
-## ⚡ Back-End
-
-<h3>I have experience</h3>
-<p align="start">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi" />
-  </a>
-</p>
-
-## ⚡ Softwares and Tools
-
-<p align="start">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker,nginx,npm,linux,azure" />
-  </a>
-</p>
-
-## ⚡ Database
-
-<p align="start">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sequelize,prisma,firebase,mysql,mongo,postgresql,mssql" />
-  </a>
-</p>
-
-## 🌐 Redes Sociais
-
-<!-- Redes sociais de contato -->
-<div align="center">
-<a href = "mailto:edufernandes.1895@@gmail.com"><img src="https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/devdudu/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=footer"/>
+> **Secure by design. Pragmatic by choice.**
+> Clear boundaries, explicit contracts, and maintainable software over unnecessary complexity.
